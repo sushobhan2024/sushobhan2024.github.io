@@ -17,7 +17,7 @@ I am a PhD student in Information Science at [Drexel University](https://drexel.
   * Passed my PhD Comprehensive Exam!
 * **July 2026**
   * Our full paper <b><i>On the Convergent Validity of Offline Evaluation Designs for Recommender Systems</i></b> is accepted to the <b>Main Track</b> at <b>ACM RecSys 2026!</b> (acceptance rate: 18%)
-  * Appointed to the <b>Program Committee</b> for ACM RecSys 2026 Research & Practice Notes and Demos tracks.
+  * <b>Reviewer</b> (Program Committee Member) for ACM RecSys 2026 Research & Practice Notes and Demos tracks.
   * Selected as a <b>Student Volunteer</b> for ACM RecSys 2026.
 * **April 2025**: Our paper <b><i>User and Recommender Behavior Over Time</i></b> is accepted to the <b>FairUMAP Workshop</b> at <b>ACM UMAP 2025!</b>
 * **October 2024**: Joined the <b>INERTIA Laboratory</b> and started working on the <b>POPROX</b> project.
