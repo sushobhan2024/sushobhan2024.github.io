@@ -12,7 +12,7 @@ I am a PhD student in Information Science at [Drexel University](https://drexel.
 
 📰 News
 ======
-* **December 2026**: Our paper <b><i>Designing HCAI Field Experiment Research Platforms: The POPROX News Experience</i></b> is accepted for publication in the <b>International Journal of Human-Computer Interaction (IJHCI)!</b>
+* **December 2026**: Our paper <b><i>Designing HCAI Field Experiment Research Platforms: The POPROX News Experience</i></b> is accepted to the <b>International Journal of Human-Computer Interaction (IJHCI)!</b>
 * **August 2026**:
   * Our paper <b><i>Book Readership During Movie Releases: An Exploratory Analysis</i></b> is accepted to the <b>RecTemp</b> (Temporal Reasoning in Recommender Systems) Workshop at ACM RecSys 2026!
   * Passed my PhD Comprehensive Exam!
